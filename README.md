@@ -3,7 +3,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-emerald.svg)](LICENSE)
 [![n8n 1.x Compatible](https://img.shields.io/badge/n8n-1.x%20Ready-orange.svg)](#quick-copy-paste-ssrf-url-guard)
 [![OWASP Aligned](https://img.shields.io/badge/Security-OWASP%20Aligned-38bdf8.svg)](./2027_n8n_security_checklist.md)
-[![Full Production Kits — 20% Off LAUNCH20](https://img.shields.io/badge/Full%20Hardened%20Kits-20%25%20Off%20LAUNCH20-ff681c.svg)](https://hamzanasri2027.gumroad.com/l/ddjiqc/LAUNCH20)
+[![Full Production Kits — 50% Off FIRST10](https://img.shields.io/badge/Full%20Hardened%20Kits-50%25%20Off%20FIRST10-ff681c.svg)](https://hamzanasri2027.gumroad.com/l/ddjiqc/FIRST10)
 
 <p align="center">
   <a href="https://hamzanasri2027.gumroad.com/">
@@ -11,8 +11,12 @@
   </a>
 </p>
 
-> **Want the complete ready-to-import hardened n8n JSON agents, full `CLAUDE.md` / `.cursorrules` / Python pre-commit secret scanner, and ColdMail AI Sheets plugin?**
-> Grab the **[Free €0+ Starter ZIP](https://hamzanasri2027.gumroad.com/l/lqlwn)**, the **[Claude Code & Cursor Security Rules Kit (€23.20 w/ `LAUNCH20`)](https://hamzanasri2027.gumroad.com/l/tahtjp/LAUNCH20)**, the **[10-Node n8n AI Support & RAG Agent (€31.20 w/ `LAUNCH20`)](https://hamzanasri2027.gumroad.com/l/iwqtnt/LAUNCH20)**, or **[All 6 Core Tools in the 2027 Founder Mega-Bundle (€63.20 w/ `LAUNCH20` — Save 45% + 20%)](https://hamzanasri2027.gumroad.com/l/ddjiqc/LAUNCH20)**.
+> **Ready-to-import hardened n8n JSON agents, full `CLAUDE.md` / `.cursorrules` / Python pre-commit secret scanner & more — use code `FIRST10` (First 10 Buyers — 50% OFF, 14-Day Money-Back Guarantee):**
+> - **FREE Download (€0+):** [2027 AI Automation & n8n Security Starter Pack (PDF + JS Snippets + Checklist)](https://hamzanasri2027.gumroad.com/l/lqlwn)
+> - **Claude Code & Cursor Security Rules Kit (`CLAUDE.md` + `.cursorrules` + Pre-Commit Secret Scanner):** ~~€29~~ **€14.50** with [`FIRST10`](https://hamzanasri2027.gumroad.com/l/tahtjp/FIRST10)
+> - **n8n AI Customer Support & RAG Agent (Auth Webhook + Firewall + Human Escalation + Failover JSON):** ~~€39~~ **€19.50** with [`FIRST10`](https://hamzanasri2027.gumroad.com/l/iwqtnt/FIRST10)
+> - **2027 All-Access Founder Mega-Bundle (All 6 Hardened Tools):** ~~€79~~ **€39.50** with [`FIRST10`](https://hamzanasri2027.gumroad.com/l/ddjiqc/FIRST10)
+> - **2027 Freelance Finance & Tax Tracker (Excel + Google Sheets):** ~~€19~~ **€9.50** with [`FIRST10`](https://hamzanasri2027.gumroad.com/l/vhfkb/FIRST10)
 
 ---
 
@@ -71,14 +75,15 @@ function validatePublicUrl(rawInput) {
 
 ---
 
-## Full Security-Hardened Production Kits (Use Code `LAUNCH20` — 20% Off First 25 Buyers)
+## Full Security-Hardened Production Kits (Use Code `FIRST10` — First 10 Buyers: 50% OFF, 14-Day Money-Back Guarantee)
 
-| Production Kit | Key Security Features | Link (20% Off Auto-Applied) |
+| Production Kit | Key Security Features | Link (50% Off Auto-Applied) |
 |---|---|---|
-| **Claude Code, Cursor & AI Agent Security Rules Kit** | Full `CLAUDE.md`, 4 modular `.mdc` stacks, `AGENTS.md`, zero-dependency Python pre-commit secret scanner & 2027 MCP Security Checklist | [Get Rules Kit (€23.20)](https://hamzanasri2027.gumroad.com/l/tahtjp/LAUNCH20) |
-| **n8n AI Customer Support & RAG Agent (10 Nodes)** | `X-Webhook-Secret` auth, pre-LLM prompt-injection firewall, Google Sheets RAG + `<0.75` human gate, 429/503 dead-letter failover | [Get RAG Agent (€31.20)](https://hamzanasri2027.gumroad.com/l/iwqtnt/LAUNCH20) |
-| **ColdMail AI for Google Sheets (v2.0)** | Private `PropertiesService` key storage, `@OnlyCurrentDoc`, SSRF redirect guard & 50-row batching (~$0.03 / 100 leads) | [Get Sheets Plugin (€19.20)](https://hamzanasri2027.gumroad.com/l/ekjait/LAUNCH20) |
-| **2027 All-Access Founder Mega-Bundle (6 Tools)** | ColdMail AI + 2 Hardened n8n Workflows + 2027 Finance Tracker + B2B Swipe File + Agency Security SOPs (Save 45% + 20%) | [Get All 6 Tools (€63.20)](https://hamzanasri2027.gumroad.com/l/ddjiqc/LAUNCH20) |
-| **FREE €0+ Security Starter ZIP on Gumroad** | Packaged ZIP version of this starter kit + future updates | [Download Free (€0+)](https://hamzanasri2027.gumroad.com/l/lqlwn) |
+| **FREE €0+ Security Starter Pack on Gumroad** | 2027 AI Automation & n8n Security Starter Pack (PDF + JS Snippets + Checklist) | [Download Free (€0+)](https://hamzanasri2027.gumroad.com/l/lqlwn) |
+| **Claude Code & Cursor Security Rules Kit** | Full `CLAUDE.md`, `.cursorrules`, 4 modular `.mdc` stacks, `AGENTS.md`, Python pre-commit secret scanner & 2027 MCP Security Checklist | [~~€29~~ €14.50 w/ FIRST10](https://hamzanasri2027.gumroad.com/l/tahtjp/FIRST10) |
+| **n8n AI Customer Support & RAG Agent (10 Nodes)** | `X-Webhook-Secret` auth, pre-LLM prompt-injection firewall, Google Sheets RAG + `<0.75` human escalation + failover JSON | [~~€39~~ €19.50 w/ FIRST10](https://hamzanasri2027.gumroad.com/l/iwqtnt/FIRST10) |
+| **2027 All-Access Founder Mega-Bundle (All 6 Hardened Tools)** | ColdMail AI + 2 Hardened n8n Workflows + 2027 Finance Tracker + B2B Swipe File + Agency Security SOPs | [~~€79~~ €39.50 w/ FIRST10](https://hamzanasri2027.gumroad.com/l/ddjiqc/FIRST10) |
+| **2027 Freelance Finance & Tax Tracker (Excel + Google Sheets)** | Automated freelance revenue, quarterly tax reserves & expense tracking | [~~€19~~ €9.50 w/ FIRST10](https://hamzanasri2027.gumroad.com/l/vhfkb/FIRST10) |
+| **ColdMail AI for Google Sheets (v2.0)** | Private `PropertiesService` key storage, `@OnlyCurrentDoc`, SSRF redirect guard & 50-row batching (~$0.03 / 100 leads) | [Get Sheets Plugin (50% Off w/ FIRST10)](https://hamzanasri2027.gumroad.com/l/ekjait/FIRST10) |
 
 Full storefront & security audit: **https://hamzanasri2027.gumroad.com/** | **https://hamzanasri2027.gumroad.com/security** | **30% Affiliate Program:** https://hamzanasri2027.gumroad.com/affiliates
